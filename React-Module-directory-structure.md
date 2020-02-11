@@ -4,7 +4,7 @@
   ├ assets/
   │ ├ css/
   │ │ └ IndexController/
-  │ │   └ controllerAction.css
+  │ │   ├ controllerAction.css <-- Automatically included Stylesheet
   │ │   └ ...
   │ │
   │ ├ img/
@@ -12,15 +12,15 @@
   │ │
   │ └ js/
   │   └ IndexController/
-  │     └ controllerAction.js
+  │     ├ controllerAction.js <--- Automatically included Javascript
   │     └ ...
   │
-  ├ .fronted/ (DEV)
+  ├ .fronted/ <------------------------------------------------- DEV
   │ └ IndexController/
   │ │ └ controllerAction/
   │ │   ├ Action.js
   │ │   ├ index.js
-  │ │   └ routes.js
+  │ │   ├ routes.js
   │ │   └ ...
   │ ├ Circle.scss
   │ ├ ErrorBoundary.js
@@ -40,7 +40,12 @@
   │ ├ manifest.json*
   │ └ runtime.js*
   │
-  └ extension.json
+  ├ .gitignore <------------------------------------------------ DEV
+  ├ package.json <---------------------------------------------- DEV
+  ├ webpack.config.js <----------------------------------------- DEV
+  ├ yarn.lock <------------------------------------------------- DEV
+  ├ yarn-error.log <-------------------------------------------- DEV
+  └ extension.json 
 ```
 
-`*` Is automatically created via `@symfony/webpack-encore`
+`*` Is automatically created via `@symfony/webpack-encore` and the command `yarn encore production/dev`
