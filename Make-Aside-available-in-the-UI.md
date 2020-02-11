@@ -59,7 +59,7 @@ ReactDOM.render(<LayoutSidebarAside />, document.getElementById('_layout_sidebar
 
 ```
 
-Here is a standard template with different DOM elements for the aside. This template is mandatory because the UI should be designed evenly. This is the <LayoutSidebarAside /> element used above.
+Here is a standard template with different DOM elements for the aside. This template is mandatory because the UI should be designed evenly. This is the `<LayoutSidebarAside />` element used above.
 
 ```js
 /*
