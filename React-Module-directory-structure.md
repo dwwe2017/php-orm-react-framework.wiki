@@ -48,4 +48,6 @@
   └ extension.json 
 ```
 
-`*` Is automatically created via `@symfony/webpack-encore` and the command `yarn encore production/dev`
+`*` Automatically created via `yarn encore production/dev`
+
+A corresponding sample project can also be found at [dwwe2017/php-orm-rf-module-skeletton](https://github.com/dwwe2017/php-orm-rf-module-skeletton)
