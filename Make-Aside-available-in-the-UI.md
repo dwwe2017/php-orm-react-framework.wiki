@@ -1,4 +1,4 @@
-All you have to do is render the corresponding element in the HTML DOM with the id "aside". In the following example we added the render declaration of the index.js, which then contains the render method for the module action as well as the render method to implement the aside in the UI.
+All you have to do is render the corresponding element in the HTML DOM with the id `aside`. In the following example we added the render declaration of the index.js, which then contains the render method for the module action as well as the render method to implement the aside in the UI.
 
 ```js
 import React, {Suspense} from 'react'
