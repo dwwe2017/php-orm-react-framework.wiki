@@ -31,19 +31,19 @@ ReactDOM.render(<App {...initProps} />, document.getElementById(renderDOM));
 /**
  * The aSide is then also called up and rendered here
  */
-ReactDOM.render(<LayoutSidebarAside />, document.getElementById('_layout_sidebar_aside_react_entry'));
+ReactDOM.render(<LayoutSidebarAside />, document.getElementById('aside'));
 
 ```
 
 Here is a standard template with different DOM elements for the aside. This template is mandatory because the UI should be designed evenly. This is the `<LayoutSidebarAside />` element used above.
 
-```js
+```jsx
 import React, {Component} from "react";
 
 export default class LayoutSidebarAside extends Component {
     render() {
         return (
-            <div className="c-sidebar c-sidebar-lg c-sidebar-light c-sidebar-right c-sidebar-overlaid" id="aside">
+            <>
                 <button className="c-sidebar-close c-class-toggler" type="button" data-target="_parent" data-class="c-sidebar-show" responsive="true">
                     <svg className="c-icon">
                         <use xlinkHref="assets/vendors/@coreui/icons/svg/free.svg#cil-x"/>
@@ -327,7 +327,7 @@ export default class LayoutSidebarAside extends Component {
                         <small className="text-muted">25GB/256GB</small>
                     </div>
                 </div>
-            </div>
+            </>
         )
     }
 }
